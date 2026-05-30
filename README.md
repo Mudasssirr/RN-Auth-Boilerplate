@@ -1,97 +1,65 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# React Native Auth Boilerplate (with Redux Toolkit & Node.js Integration)
 
-# Getting Started
+A production-ready, clean, and modern React Native authentication boilerplate. This project comes pre-configured with complete authentication flows, global state management using Redux Toolkit, persistent storage, and seamless API integration designed to connect with a Node.js backend. 
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+Simply clone, install dependencies, configure your API URL, and you are ready to build!
 
-## Step 1: Start Metro
+---
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## Features
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+* **Complete Auth Flow:** Out-of-the-box support for Login, Signup, OTP Verification, and Resend OTP.
+* **Global State Management:** Powered by `@reduxjs/toolkit` for clean, scalable, and predictable state architecture.
+* **State Persistence:** Integrated with `redux-persist` and `AsyncStorage` so users stay logged in even after closing the app.
 
-```sh
-# Using npm
+---
+
+## Packages Used
+
+Here are the core dependencies driving this boilerplate:
+
+* **State Management:** `@reduxjs/toolkit` (^2.12.0), `react-redux` (^9.3.0), `redux-persist` (^6.0.0)
+* **Storage:** `@react-native-async-storage/async-storage` (^3.1.1)
+* **Navigation:** `@react-navigation/native` (^7.2.4), `@react-navigation/native-stack` (^7.15.1), `react-native-screens` (^4.25.2)
+* **Networking:** `axios` (^1.16.1)
+* **UI/UX & Safety:** `react-native-safe-area-context` (^5.8.0), `react-native-flash-message` (^0.4.2)
+* **Core:** `react` (19.2.3), `react-native` (0.85.3)
+
+---
+
+## 📋 Prerequisites
+
+Before running the React Native app, ensure you have the following installed and configured:
+
+1.  **Running Node.js Backend:** * **CRITICAL:** You must have your Node.js authentication backend running locally or hosted.
+2.  **Node.js** (LTS Version recommended) & npm/yarn.
+3.  **React Native Environment Setup:** Properly configured Android Studio (for Android Emulator) and/or Xcode (for iOS Simulator).
+    * The backend must support the following API endpoints:
+        * `POST /signup` (User registration)
+        * `POST /login` (User authentication)
+        * `POST /verify-otp` (OTP verification)
+        * `POST /resend-otp` (OTP resend request)
+
+---
+
+## ⚙️ Installation & Setup Guide
+
+Follow these simple steps to get your mobile application up and running.
+
+### 1. Clone the Repository
+
+git clone <your-repository-url>
+cd RNAuth
+
+### 2. Install Dependencies
+
+npm install
+
+### 3. Configure API Endpoint
+
+export const BASE_URL = 'http://<YOUR_LOCAL_IP_ADDRESS>:<PORT>/api';
+
+### 4. Run the project
+
 npm start
-
-# OR using Yarn
-yarn start
-```
-
-## Step 2: Build and run your app
-
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
-
-### Android
-
-```sh
-# Using npm
 npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### iOS
-
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
-
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
-
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
