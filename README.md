@@ -55,7 +55,7 @@ cd RNAuth
 
 npm install
 
-### 3. Configure API Endpoint
+### 3. Configure API Endpoint (config/apiConfig.tsx)
 
 export const BASE_URL = 'http://<YOUR_LOCAL_IP_ADDRESS>:<PORT>/api';
 
